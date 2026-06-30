@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+.npm
+.pnpm-store/
+
+# ---- Vite/TS ----
+dist/
+.vite/
+*.tsbuildinfo
+
+# ---- Editor ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ---- Project data(MVP 本地持久化) ----
+backend/data/
+backend/uploads/
+backend/tests/fixtures/*.pdf
+!backend/tests/fixtures/.gitkeep
+
+# ---- Env ----
+.env
+.env.local
+*.env.local
+
+# ---- DB ----
+*.sqlite
+*.sqlite-journal
+*.db
+
+# ---- CodeGraph ----
+.codegraph/
